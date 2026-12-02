@@ -75,7 +75,7 @@ class _LoginPageState extends State<LoginPage> {
                     ),
                     label: Text('email'),
                   ),
-                  controller: emailController,
+                  controller: usernameController,
                   validator: (value) {
                     if (value == null || value.isEmpty) {
                       return 'This field is required';
